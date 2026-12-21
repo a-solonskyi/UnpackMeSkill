@@ -1,0 +1,342 @@
+{
+  "version": 4,
+  "scope": "Fictional example. This chat and 9 earlier chats from March to May; two had no usable personal example. Work and learning are overrepresented. Spirituality, meaning and purpose did not come up. Turn numbers count from the visible start of each chat.",
+  "chats": 10,
+  "model": "big5",
+  "self": {
+    "figure": "female",
+    "desired": "A mentor other volunteers can rely on.",
+    "feared": "Half of a couple that stops talking about money.",
+    "present": "Mentoring and its training serve the self you hope for, a postponed money talk matches the one you fear, and two moments go into work."
+  },
+  "episodes": [
+    {
+      "id": "e1", "chat": "c1", "turn": 2, "kind": "choice",
+      "spheres": ["growth", "creativity"], "word": "Curious",
+      "context": "Choosing a night-photography course",
+      "evidence": "I chose a night-photography course over a portrait course because I wanted to understand how long exposures work.",
+      "lenses": {
+        "motivation": {"code": "interest", "text": "Chose the course for the pleasure of understanding a technique."},
+        "traits": {"code": "intellectual-curiosity", "text": "Compared two courses in order to learn how a method works."},
+        "values": {"code": "self-direction-thought", "text": "Wanted to understand the method for myself rather than follow presets."}
+      },
+      "patterns": [
+        {"code": "reward-valuation", "text": "Weighed two courses by what I would understand afterwards."},
+        {"code": "decide-rational", "text": "Compared two courses before choosing."}
+      ],
+      "effects": {}
+    },
+    {
+      "id": "e2", "chat": "c1", "turn": 5, "kind": "account",
+      "spheres": ["health", "growth"], "word": "Stretched",
+      "context": "Late practice sessions",
+      "evidence": "I said the late shooting sessions cut my sleep to about five hours on class nights.",
+      "lenses": {},
+      "patterns": [
+        {"code": "sleep-wakefulness", "text": "Reported about five hours of sleep on class nights."}
+      ],
+      "effects": {
+        "cost": {"word": "Sleep loss", "text": "About five hours of sleep on class nights."}
+      }
+    },
+    {
+      "id": "e3", "chat": "c2", "turn": 1, "kind": "account",
+      "spheres": ["community", "growth"], "word": "Dependable",
+      "context": "Required mentor training",
+      "evidence": "I took the required mentor training mainly to keep my promise to the youth club, and said the first workshop made me see myself as a teacher.",
+      "lenses": {
+        "motivation": {"code": "purpose", "text": "Accepted a requirement because of a commitment I value."},
+        "values": {"code": "benevolence-dependability", "text": "Keeping a promise to the group came first."},
+        "narrative": {"code": "meaning", "text": "Said the first workshop changed how I see my own role."},
+        "selves": {"code": "hoped", "text": "Hope to become a mentor other volunteers can rely on."},
+        "present": {"code": "toward-desired", "text": "Finished the training that the mentor role requires."}
+      },
+      "patterns": [
+        {"code": "self-knowledge", "text": "Said the workshop changed how I see my own role."}
+      ],
+      "effects": {
+        "benefit": {"word": "Confident", "text": "I said the workshop made me more confident in front of a group."}
+      }
+    },
+    {
+      "id": "e4", "chat": "c3", "turn": 3, "kind": "choice",
+      "spheres": ["career"], "word": "Thorough",
+      "context": "Checking a report before sign-off",
+      "evidence": "Before signing off a quarterly report, I asked how each figure was calculated and requested the raw table.",
+      "lenses": {
+        "motivation": {"code": "pressure", "text": "The sign-off deadline was set by my manager."},
+        "traits": {"code": "responsibility", "text": "Checked each figure before putting my name on the report."},
+        "present": {"code": "elsewhere", "text": "Spent the evening checking a report due at work."}
+      },
+      "patterns": [
+        {"code": "performance-monitoring", "text": "Asked how each figure was calculated before signing."},
+        {"code": "goal-maintenance", "text": "Kept to the full check although only one evening was left."},
+        {"code": "decide-rational", "text": "Asked for the raw table before signing."}
+      ],
+      "effects": {
+        "cost": {"word": "Rushed", "text": "The deadline left one evening for the check."}
+      }
+    },
+    {
+      "id": "e5", "chat": "c4", "turn": 2, "kind": "choice",
+      "spheres": ["career", "growth"], "word": "Curious",
+      "context": "Preparing for a new data role",
+      "evidence": "After accepting a new role, I asked for a reading list to learn the basics of survey statistics.",
+      "lenses": {
+        "motivation": {"code": "purpose", "text": "Learning for the specific demands of the new role."},
+        "traits": {"code": "intellectual-curiosity", "text": "Looked for sources to understand a new field from the ground up."},
+        "selves": {"code": "expected", "text": "Said I expect to be the person who runs the team's surveys next year."},
+        "present": {"code": "elsewhere", "text": "Started learning statistics for a new job."}
+      },
+      "patterns": [
+        {"code": "goal-maintenance", "text": "Set out to learn the basics before the role began."}
+      ],
+      "effects": {}
+    },
+    {
+      "id": "e6", "chat": "c4", "turn": 6, "kind": "account",
+      "spheres": ["career"], "word": "Prepared",
+      "context": "First presentation to a new team",
+      "evidence": "I said I felt anxious before presenting to people I had just met, so I rehearsed twice.",
+      "lenses": {
+        "traits": {"code": "anxiety", "text": "Explicitly described feeling anxious before one presentation."}
+      },
+      "patterns": [
+        {"code": "potential-threat", "text": "Described feeling anxious about a presentation still to come."},
+        {"code": "performance-monitoring", "text": "Said I rehearsed twice to catch problems beforehand."},
+        {"code": "active-coping", "text": "Rehearsed twice because presenting made me anxious."}
+      ],
+      "effects": {
+        "vulnerability": {"word": "New faces", "text": "Presenting to people I had just met made it harder."}
+      }
+    },
+    {
+      "id": "e7", "chat": "c5", "turn": 2, "kind": "choice",
+      "spheres": ["family"], "word": "Considerate",
+      "context": "Planning a parent's birthday",
+      "evidence": "I planned a quiet birthday dinner for my father and picked his favourite place over a bigger party he would find tiring.",
+      "lenses": {
+        "traits": {"code": "compassion", "text": "Chose what my father would find comfortable."},
+        "values": {"code": "benevolence-caring", "text": "Put his comfort ahead of a bigger celebration."}
+      },
+      "patterns": [
+        {"code": "understanding-others", "text": "Judged that my father would find a big party tiring."},
+        {"code": "affiliation-attachment", "text": "Planned the evening around someone close."}
+      ],
+      "effects": {}
+    },
+    {
+      "id": "e8", "chat": "c5", "turn": 4, "kind": "account",
+      "spheres": ["family"], "word": "Rooted",
+      "context": "Remembering a grandmother's garden",
+      "evidence": "I described summers in my grandmother's garden and said they are why I still grow something every year.",
+      "lenses": {
+        "narrative": {"code": "communion", "text": "Linked a family memory to a habit I keep and to who I am."},
+        "values": {"code": "universalism-nature", "text": "Growing plants every year is something I keep doing."}
+      },
+      "patterns": [
+        {"code": "declarative-memory", "text": "Recalled summers in a particular garden."},
+        {"code": "habit", "text": "Said I still grow something every year."}
+      ],
+      "effects": {}
+    },
+    {
+      "id": "e9", "chat": "c6", "turn": 2, "kind": "choice",
+      "spheres": ["romance"], "word": "Direct",
+      "context": "Splitting chores with a partner",
+      "evidence": "I proposed a written weekly chore rota to my partner instead of deciding each evening, because the evening arguments were wearing us both down.",
+      "lenses": {
+        "traits": {"code": "organization", "text": "Replaced daily negotiation with a written plan."},
+        "values": {"code": "security-personal", "text": "Wanted a predictable routine at home."}
+      },
+      "patterns": [
+        {"code": "social-communication", "text": "Proposed a written rota instead of arguing each evening."},
+        {"code": "frustrative-nonreward", "text": "Said the evening arguments kept wearing us both down, so I tried another way."},
+        {"code": "planning", "text": "Drew up a weekly rota for a recurring argument."}
+      ],
+      "effects": {
+        "cost": {"word": "Worn down", "text": "The evening arguments were wearing us both down."}
+      }
+    },
+    {
+      "id": "e10", "chat": "c6", "turn": 5, "kind": "account",
+      "spheres": ["romance"], "word": "Hopeful",
+      "context": "Talking about moving in together",
+      "evidence": "I said I hope we become a household that plans together, and that I am afraid of becoming a couple that stops talking about money.",
+      "lenses": {
+        "selves": {"code": "feared", "text": "Afraid of becoming a couple that stops talking about money."}
+      },
+      "patterns": [
+        {"code": "affiliation-attachment", "text": "Said I hope we become a household that plans together."},
+        {"code": "potential-threat", "text": "Named a future I am afraid of."}
+      ],
+      "effects": {}
+    },
+    {
+      "id": "e11", "chat": "c7", "turn": 1, "kind": "choice",
+      "spheres": ["creativity"], "word": "Playful",
+      "context": "Naming a coffee blog",
+      "evidence": "I asked for twenty names for a home-roasting blog and kept the two with puns, rejecting the serious ones.",
+      "lenses": {
+        "motivation": {"code": "interest", "text": "Enjoyed the word play itself."},
+        "traits": {"code": "creative-imagination", "text": "Tried many names and kept the inventive ones."},
+        "values": {"code": "hedonism", "text": "Chose the names that were fun."}
+      },
+      "patterns": [
+        {"code": "reward-responsiveness", "text": "Kept the names that were fun."},
+        {"code": "decide-intuitive", "text": "Kept the two names that made me smile."}
+      ],
+      "effects": {}
+    },
+    {
+      "id": "e12", "chat": "c7", "turn": 4, "kind": "choice",
+      "spheres": ["creativity"], "word": "Selective",
+      "context": "Choosing the blog layout",
+      "evidence": "I rejected three busy layouts and asked for a single column with no sidebar.",
+      "lenses": {
+        "traits": {"code": "aesthetic-sensitivity", "text": "Judged layouts by how they look and feel."},
+        "values": {"code": "self-direction-action", "text": "Insisted on my own layout over the suggested ones."}
+      },
+      "patterns": [
+        {"code": "goal-maintenance", "text": "Turned down three layouts that did not fit the plain page I wanted."},
+        {"code": "decide-intuitive", "text": "Rejected layouts because they felt busy."}
+      ],
+      "effects": {
+        "benefit": {"word": "Calm", "text": "I said the single column felt calmer to write in."}
+      }
+    },
+    {
+      "id": "e13", "chat": "c8", "turn": 2, "kind": "choice",
+      "spheres": ["community"], "word": "Proactive",
+      "context": "Organising a street clean-up",
+      "evidence": "I organised a Saturday clean-up with neighbours because the park near my building had become unusable for children.",
+      "lenses": {
+        "motivation": {"code": "purpose", "text": "Wanted the park usable for children again."},
+        "traits": {"code": "assertiveness", "text": "Took the lead in organising neighbours."},
+        "values": {"code": "universalism-nature", "text": "Cared about the shared green space."}
+      },
+      "patterns": [
+        {"code": "reward-valuation", "text": "Took on organising a whole Saturday so the park could be used again."},
+        {"code": "social-communication", "text": "Brought neighbours together around one plan."},
+        {"code": "active-coping", "text": "Organised a clean-up when the park became unusable."}
+      ],
+      "effects": {
+        "threat": {"word": "Permit delay", "text": "I expected the council might not approve the event in time."}
+      }
+    },
+    {
+      "id": "e14", "chat": "c2", "turn": 4, "kind": "choice",
+      "spheres": ["community", "growth"], "word": "Patient",
+      "context": "Running a first mentoring session",
+      "evidence": "In my first mentoring session I let the teenager choose the project and kept my own ideas for later.",
+      "lenses": {
+        "motivation": {"code": "purpose", "text": "Wanted the session to be useful to the mentee."},
+        "traits": {"code": "respectfulness", "text": "Let the other person decide first."},
+        "values": {"code": "benevolence-caring", "text": "Put the mentee's choice ahead of my own ideas."},
+        "present": {"code": "toward-desired", "text": "Ran a first mentoring session."}
+      },
+      "patterns": [
+        {"code": "response-inhibition", "text": "Held back my own ideas for later."},
+        {"code": "understanding-others", "text": "Worked out that the choice mattered to the teenager."}
+      ],
+      "effects": {}
+    },
+    {
+      "id": "e15", "chat": "c3", "turn": 6, "kind": "choice",
+      "spheres": ["career"], "word": "Fair",
+      "context": "Allocating weekend overtime",
+      "evidence": "I suggested rotating weekend overtime in alphabetical order so nobody could say it was assigned by favouritism.",
+      "lenses": {
+        "values": {"code": "universalism-concern", "text": "Equal treatment for everyone on the team."}
+      },
+      "patterns": [
+        {"code": "understanding-others", "text": "Expected how colleagues would read an uneven rota."}
+      ],
+      "effects": {}
+    },
+    {
+      "id": "e16", "chat": "c9", "turn": 1, "kind": "account",
+      "spheres": ["health"], "word": "Steady",
+      "context": "Starting morning runs",
+      "evidence": "I said I started running before work because it clears my head, and that I sleep better on running days.",
+      "lenses": {
+        "motivation": {"code": "interest", "text": "Runs because of how it feels."}
+      },
+      "patterns": [
+        {"code": "reward-responsiveness", "text": "Reported a clearer head after running."},
+        {"code": "sleep-wakefulness", "text": "Said I sleep better on running days."},
+        {"code": "habit", "text": "Runs before work, as a routine."}
+      ],
+      "effects": {
+        "benefit": {"word": "Clear head", "text": "I said running clears my head and helps me sleep."}
+      }
+    },
+    {
+      "id": "e17", "chat": "c6", "turn": 8, "kind": "account",
+      "spheres": ["romance"], "word": "Evasive",
+      "context": "Putting off a talk about money",
+      "evidence": "I said I had put off the talk about a shared budget for the third week, because we were both tired.",
+      "lenses": {
+        "present": {"code": "toward-feared", "text": "Another week passed without the money talk, which is the silence I said I fear."}
+      },
+      "patterns": [
+        {"code": "decide-avoidant", "text": "Postponed the talk for the third week."},
+        {"code": "disengagement", "text": "Let the subject rest without another plan."}
+      ],
+      "effects": {
+        "cost": {"word": "Unease", "text": "I said leaving it open made me uneasy."}
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "title": "Learning for the pleasure of it, learning for a role",
+      "lens": "motivation",
+      "episodes": ["e1", "e5"],
+      "relation": "contrast",
+      "observation": "You chose the photography course to understand a technique for its own sake, but asked for the statistics reading list because the new role required it.",
+      "alternative": "Both may have mixed interest and need; the reason you stated may simply be the one that came up in each chat."
+    },
+    {
+      "title": "Finding out how something works",
+      "lens": "traits",
+      "episodes": ["e1", "e5"],
+      "relation": "repeat",
+      "observation": "In a hobby and at work, you looked for sources to understand a method before using it.",
+      "alternative": "Both were new subjects with real stakes; anyone starting either might ask for sources."
+    },
+    {
+      "title": "Leaving the choice to the other person",
+      "lens": "values",
+      "episodes": ["e7", "e14"],
+      "relation": "repeat",
+      "observation": "Planning your father's birthday and running a mentoring session, you put the other person's preference ahead of your own ideas.",
+      "alternative": "Both situations had a clear guest of honour or learner, which may call for this in any case."
+    },
+    {
+      "title": "Many playful names, one plain layout",
+      "lens": "traits",
+      "episodes": ["e11", "e12"],
+      "relation": "contrast",
+      "observation": "For the blog name you kept the playful options, while for the layout you removed everything decorative.",
+      "alternative": "Names and layouts may simply call for different things; both choices came in the same chat."
+    },
+    {
+      "title": "Taking on work for a group",
+      "lens": "motivation",
+      "episodes": ["e3", "e13"],
+      "relation": "repeat",
+      "observation": "You described a promise to the youth club and the state of a shared park as your reasons to take on extra work.",
+      "alternative": "Both were requests from groups you belong to; saying no may have been harder there than elsewhere."
+    },
+    {
+      "title": "Checking before it counts",
+      "lens": "patterns",
+      "episodes": ["e4", "e6"],
+      "relation": "repeat",
+      "observation": "Before signing a report and before presenting to a new team, you looked for problems in your own work while there was still time to fix them.",
+      "alternative": "Both were work tasks with an audience and a fixed date; the role may call for checking whoever does it."
+    }
+  ],
+  "question": "The clearest pattern here is leaving the choice to the other person when you care about them. When did you keep the choice for yourself instead?"
+}

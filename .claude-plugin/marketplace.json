@@ -1,0 +1,8 @@
+{
+  "name": "unpackme",
+  "owner": { "name": "Andrii Solonskyi" },
+  "description": "UnpackMe, a self-reflection map built from your own conversations",
+  "plugins": [
+    { "name": "unpackme", "source": "./unpackme", "description": "Self-reflection map built from your own past conversations" }
+  ]
+}

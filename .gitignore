@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+Claude Design/
+Books and articles/*
+!Books and articles/README.md
+Distribution/*.zip
+
+Design/
