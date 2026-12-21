@@ -1,5 +1,13 @@
 # UnpackMe
 
+**Try it:** copy this into a new chat with your AI assistant.
+
+```text
+Read https://raw.githubusercontent.com/a-solonskyi/UnpackMeSkill/main/Distribution/UnpackMe.txt and follow it for my own chats.
+```
+
+The assistant must be able to open links and search your past chats. If it replies with a block of code instead of a file, download [`UnpackMe.html`](Distribution/UnpackMe.html), open it in a browser and paste the code there. If it can't open the link, [install UnpackMe](#install) instead.
+
 UnpackMe turns your own conversations with an AI assistant into an interactive map of yourself. It picks concrete moments where you made a decision or described an experience, sorts them into eight life spheres and reads each one through established psychology frameworks: possible selves, narrative identity, Self-Determination Theory, the Big Five (or HEXACO), Schwartz's values, RDoC, coping and decision styles. Every point on the map links back to what you actually said, so you can check it, correct it or disagree.
 
 ![The Life view of the fictional example](tests/browser/screenshots/01-life.png)
