@@ -7,11 +7,11 @@ Claude is the lead developer of UnpackMe. It helps people revisit their own conv
 | Path | Role |
 |---|---|
 | `unpackme/` | The plugin: manifest, listing README, logo and the skill. `.claude-plugin/marketplace.json` at the root lets Claude Code and Codex install it from GitHub. |
-| `unpackme/skills/unpackme/SKILL.md` | The skill and the single source of behaviour. Its body is also the plain prompt, so keep it self-contained. |
+| `unpackme/skills/unpackme/SKILL.md` | The skill and the single source of behaviour. Everything before `## 6. Reply` is also the plain prompt, so write it as a direct instruction to an assistant that knows nothing about UnpackMe: no product name, no install details, positive instructions instead of lists of prohibitions. `build.py` holds the prompt's own Reply section (JSON only). |
 | `unpackme/skills/unpackme/scripts/render.py` | Checks a result against the version 4 contract and writes it into the report. Standard library only. |
 | `unpackme/skills/unpackme/assets/report.html` | The report: one self-contained page (Globe design) with a data slot and a sample slot. Edit it directly. |
 | `tests/fictional.json` | The only fixture and the viewer's demo. Fictional, never real chat logs. |
-| `Distribution/` | `build.py` and what it writes: `UnpackMe.txt`, `UnpackMe.html` (viewer with the demo), `unpackme.zip` (the skill, for ChatGPT) and `unpackme-plugin.zip` (the plugin, for claude.ai and the directories); both ZIPs are git-ignored. Never edit the outputs by hand. |
+| `Distribution/` | `build.py` and what it writes: `UnpackMe.txt`, `UnpackMe.html` (the prompt to copy, the viewer and the demo; also the public artifact), `unpackme.zip` (the skill, for ChatGPT) and `unpackme-plugin.zip` (the plugin, for claude.ai and the directories); both ZIPs are git-ignored. Never edit the outputs by hand. |
 | `Design/` | The owner's private Globe v2 preview built from their real data, with its spec and screenshots. Git-ignored. Never copy its data elsewhere. |
 | `Books and articles/` | Source notes; the reading copies stay local. |
 
@@ -20,6 +20,7 @@ Claude is the lead developer of UnpackMe. It helps people revisit their own conv
 - Read [the methodology](METHODOLOGY.md) and [the skill](unpackme/skills/unpackme/SKILL.md) before changing behaviour. Edit the skill first, then run `python3 Distribution/build.py` and `python3 -m unittest discover -s tests` from the repository root.
 - Lens codes live in three places: SKILL.md, `CODES` in render.py and `DOM` in report.html (`patterns` holds the RDoC, coping and decision codes of the Patterns view). Change all three together; `test_codes_match_skill_and_report` fails otherwise.
 - After any change to report.html, run `node tests/browser/walkthrough.mjs` (Node 22+, Google Chrome) and expect `failures: 0`. Add `--shots` to refresh `tests/browser/screenshots/` and look at them.
+- `Distribution/UnpackMe.html` is also hosted as the artifact https://claude.ai/artifact/Dz3cdgMa5PG3ucFVwC2B6W, whose link is in SKILL.md, README.md and PRIVACY.md. After a change to the skill or report, build, then republish that file to the same artifact (slug `6924ab82-944e-4207-a32a-10c913c64b3f`) once the owner agrees; never create a second one. Keep it without capabilities (database, uploads, asking Claude).
 - Keep README.md install steps current. Verify host capabilities against official documentation; an invocation phrase cannot grant access to history.
 - Use [the reading list](Books%20and%20articles/README.md) for sources. Record the population, task and limitations behind new claims. Never redistribute private material or unlicensed texts.
 
@@ -32,7 +33,7 @@ Claude is the lead developer of UnpackMe. It helps people revisit their own conv
 - All policy and safety text lives in the ? sheet at bottom left. Do not scatter disclaimers through the views or add an overview link.
 - Keep the design tokens and layout of `Design/SPEC.md` unless the owner asks for a change.
 - Anima appears exactly twice, as a small link at top left and a descriptive link in the footer, both to `https://anima.help/` with no tracking. Pointing at the top link draws a violet eye beside it (canvas `#eye`). Never tie it to findings.
-- Keep a readable in-chat reply alongside the file.
+- With the skill, keep a readable in-chat reply alongside the file. The pasted prompt returns the JSON only.
 
 ## Boundaries
 

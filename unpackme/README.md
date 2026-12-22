@@ -10,7 +10,7 @@ In Claude Code, install it with:
 
 ## What it reads
 
-The current chat and, when your assistant has a tool for searching past chats and it is turned on, your earlier chats. You can narrow this in the request. It does not read connected accounts, your files or the web.
+The current chat and, when your assistant has a tool for searching past chats and it is turned on, your earlier chats. You can narrow this in the request. Some assistants search chats, saved memories and connected apps with one tool; the instruction tells the assistant to use the results that come from your chats and the memories drawn from them.
 
 ## What it runs and sends
 

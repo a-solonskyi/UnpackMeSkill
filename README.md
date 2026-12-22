@@ -1,12 +1,14 @@
 # UnpackMe
 
-## Claude / ChatGPT / Gemini / Grok / Copilot / Perplexity
+## Start here: Claude / ChatGPT / any other assistant
 
-```text
-Read https://raw.githubusercontent.com/a-solonskyi/UnpackMeSkill/main/Distribution/UnpackMe.txt and follow it for my own chats.
-```
+**[Open the UnpackMe page](https://claude.ai/artifact/Dz3cdgMa5PG3ucFVwC2B6W)**
 
-Paste this into a new chat. The map covers only the chats your assistant can search. If it replies with a block of code instead of a file, download [`UnpackMe.html`](Distribution/UnpackMe.html), open it in a browser and paste the code there. If it can't open the link, [paste the whole prompt](#any-other-assistant) instead.
+1. Choose **Copy instruction**.
+2. Paste it into a new chat with your assistant and send it.
+3. Copy the code block from the reply, paste it on the same page and choose **Show my map**. If you get a file instead, drop it on the page or use **Choose a file**.
+
+The map covers only the chats your assistant can search. Claude searches past chats only on a paid plan with **Search and reference chats** turned on in Settings. The page saves nothing, so keep the chat if you want to open the map again.
 
 UnpackMe turns your own conversations with an AI assistant into an interactive map of yourself. It picks concrete moments where you made a decision or described an experience, sorts them into eight life spheres and reads each one through established psychology frameworks: possible selves, narrative identity, Self-Determination Theory, the Big Five (or HEXACO), Schwartz's values, RDoC, coping and decision styles. Every point on the map links back to what you actually said, so you can check it, correct it or disagree.
 
@@ -15,6 +17,8 @@ UnpackMe turns your own conversations with an AI assistant into an interactive m
 It gives no scores, diagnoses or advice. A missing sphere means it did not come up in your chats, nothing more.
 
 ## Install
+
+Installing is optional. With the plugin or skill, your assistant gives you the map as a file, with nothing to paste back.
 
 ### Claude (web, desktop, phone)
 
@@ -43,7 +47,7 @@ OpenAI's help page lists skill uploads for Business, Enterprise, Healthcare and 
 2. In ChatGPT, open **Plugins → Skills**, choose **Add → Upload from your computer** and pick the ZIP.
 3. Start a new chat and write **"UnpackMe this chat"**, or **"Please, UnpackMe"** if its memory settings let it refer to your past chats. ChatGPT decides which past chats it looks at, so earlier chats may be covered only in part.
 
-On other plans, use the prompt below.
+On other plans, use [the UnpackMe page](#start-here-claude--chatgpt--any-other-assistant).
 
 ### Codex
 
@@ -56,8 +60,7 @@ Codex sees only the current session.
 
 ### Any other assistant
 
-1. Copy the whole of [`Distribution/UnpackMe.txt`](Distribution/UnpackMe.txt) into a chat with any assistant that can see your conversations and send it.
-2. The assistant replies with a JSON result. Download [`Distribution/UnpackMe.html`](Distribution/UnpackMe.html), open it in a browser, paste the result and choose **Show my map**. **Try a fictional example** shows the map before you run anything.
+Use [the UnpackMe page](https://claude.ai/artifact/Dz3cdgMa5PG3ucFVwC2B6W). To work offline, download the same page, [`Distribution/UnpackMe.html`](Distribution/UnpackMe.html), and open it in a browser. The instruction alone is in [`Distribution/UnpackMe.txt`](Distribution/UnpackMe.txt).
 
 ## What the map shows
 

@@ -26,6 +26,16 @@ class ContractTest(unittest.TestCase):
     def test_no_examples(self):
         check(dict(self.data, self=EMPTY, episodes=[], comparisons=[]))
 
+    def test_unknown_turn(self):
+        check(dict(self.data, episodes=[dict(self.ep, turn=0)], comparisons=[], self=EMPTY))
+        self.bad(episodes=[dict(self.ep, turn=-1)], comparisons=[], self=EMPTY)
+
+    def test_prompt_is_the_skill_with_a_json_reply(self):
+        prompt = (ROOT / "Distribution/UnpackMe.txt").read_text(encoding="utf-8")
+        skill = (ROOT / "unpackme/skills/unpackme/SKILL.md").read_text(encoding="utf-8")
+        self.assertIn(prompt.split("## 6. Reply")[0], skill)
+        self.assertNotRegex(prompt, "UnpackMe|Anima|render.py|HEXACO")
+
     def test_bad_episode(self):
         for change in ({"chat": "c11"}, {"turn": True}, {"spheres": ["unknown"]}, {"spheres": [["career"]]},
                        {"word": "Very curious"}, {"word": ""}, {"lenses": {"traits": "Open-mindedness"}},

@@ -1,7 +1,7 @@
 {
   "name": "unpackme",
   "displayName": "UnpackMe",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Builds a self-reflection map from your own past conversations: concrete episodes across eight life spheres, read through published psychology frameworks and shown in an offline interactive HTML report. Ask \"Please, @UnpackMe\", \"UnpackMe this chat\" or \"UnpackMe raw\".",
   "author": { "name": "Andrii Solonskyi", "url": "https://github.com/a-solonskyi" },
   "homepage": "https://github.com/a-solonskyi/UnpackMeSkill",

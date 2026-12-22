@@ -4,15 +4,15 @@ The question is **what did this person do, and what changed between specific sit
 
 ## 1. Establish what is visible
 
-Honor the smallest requested scope. Use this thread and the host's built-in chat history only. Memory can point to a chat, never stand in for it. No connected accounts, files, web or links.
+Honor the smallest requested scope. The material is the person's own chats, as many as the host can reach. Where the host returns only summaries, excerpts or memories of chats, use them and record it in scope; an unknown message number is written as turn 0. In a ChatGPT trial on 22 December 2026, a rule against connected accounts made the assistant skip its whole history search, because one tool covers both. The instruction now says which results to use instead of which tools to avoid.
 
-Retrieval follows a fixed plan so that two runs over the same history find the same material: recent chats first, then two or three everyday search words per life sphere, then lens cues (reasons, self-descriptions, priorities, life stories, experiences, futures, effort and checking, routines, difficulties and choices, surroundings). The pilot showed why. It took whatever surfaced first, and 18 of 24 episodes were about work, while family, romance, meaning, narrative identity and possible selves never came up.
+Retrieval follows a fixed plan so that two runs over the same history find the same material: chats from newest to oldest, then searches for each life sphere, then the ways people talk about themselves, until searches bring up nothing new. The pilot showed why. It took whatever surfaced first, and 18 of 24 episodes were about work, while family, romance, meaning, narrative identity and possible selves never came up.
 
 Assign anonymous chat keys and user-turn numbers counted from the visible start. Record partial coverage in scope. Use only attributable first-person accounts and choices. Exclude the invocation, assistant suggestions, pasted material, other people's words, example symptoms and personas. A later explicit endorsement counts from that point. A correction supersedes an attribution, and dependent comparisons go with it. [09–10]
 
 ## 2. Extract independent episodes
 
-Keep one episode per decision or lived event, even when retold in another chat, and cite the earliest sufficient turn. A plan is evidence of an intention, never of completion. Aim for 20 to 40 episodes, at most 4 per chat and 8 per sphere, preferring variety over many similar requests. Where a sphere has evidence, include two episodes so a pattern can form.
+Keep one episode per decision or lived event, even when retold in another chat, and cite the earliest sufficient turn. A plan is evidence of an intention, never of completion. Include every episode found; there is no upper limit.
 
 Tag only spheres directly involved. They overlap, so placements can exceed episodes. A health product belongs to work or creativity unless the person describes their own health. No data means **not seen**. A gap is never filled with a weak or invented example and is never displayed as zero ability or poor well-being.
 
@@ -33,6 +33,19 @@ A lens applies only with direct support **and** a nameable code. The code is wha
 Negative emotionality and emotionality facets need an explicit description of the person's own feeling in a specific situation. The report labels them as inventory terms, not a diagnosis.
 
 **Present state.** Higgins compared the actual self with ideal and ought selves [14]. Here the comparison is with the futures a person names, and it is made episode by episode. The lean of the picture is the count of episodes in each direction, never a rating or forecast by the assistant. "Elsewhere" is a neutral third direction. The short texts for the desired, feared and present self summarize coded episodes, and the script rejects a text with no episode behind it.
+
+**Hints in Self.** People rarely name a future self in a chat. The report therefore also reads codes the episodes already carry, and keeps these readings apart as hints: small rings on the map, separate headings in the sheets, half the weight in the flow. An explicit reading always wins, and an episode gives at most one hint. Hints with the same one-word reading stand together under one label with their number, because the instruction asks the assistant to reuse a word for the same quality.
+
+| Shown as | Codes | Why |
+|---|---|---|
+| Desired self, "What mattered to you" | Openness and self-transcendence values, achievement | A value names something worth striving for [04] |
+| Feared self, "What you guarded against" | Threat patterns, self-blame, contamination, personal security | They name what the person wanted to keep away |
+| Toward the desired self | Motivation by interest or purpose | Goals the person holds as their own [01] |
+| Toward the feared self | Avoided decision, disengagement, a threat with a reported cost | Worry or avoidance took something |
+| Another direction | Motivation by pressure | A demand set the goal |
+| Story so far | Declarative memory, loss, self-knowledge | The person looked back or described themselves |
+
+This mapping is an editorial choice, not a validated measure. A hint never says that the person named that self.
 
 **Figure.** The report shows the same two statues to everyone: a fighter with a snake for the feared self and a discus thrower for the desired self. The result still records female or male when the person stated it or used gendered first-person grammar, as in Ukrainian past-tense verbs, and neutral otherwise, in case other statues are added. It is never inferred from a name, job, partner or interest.
 
@@ -63,10 +76,10 @@ Group independent episodes by lens. A repeat is the same reading in different si
 The report is one offline HTML file with a fixed design, so everyone gets the same presentation and only the data differs. It refuses network requests through its content security policy.
 
 - **Life.** A turning globe. Each episode is a point between its life-sphere hubs, labelled with its one-word reading. Choosing a sphere opens its episodes, the other spheres they involve and the comparisons they belong to. Spheres with no episode are marked "not seen".
-- **Self.** The dust forms two statues larger than the window, the feared self (left, a fighter with a snake) and the desired self (right, a discus thrower). Between them flows the present state: it rises from the story so far, gathers in a turning knot and sends a branch into the snake, into the thrower's back, arm and discus, and in another direction, sized by the number of episodes. The knot stands nearer to the self that more moments lead to. A self that was never named stays grey and reads "not seen".
+- **Self.** The dust forms two statues larger than the window, the feared self (left, a fighter with a snake) and the desired self (right, a discus thrower). Between them flows the present state: it rises from the story so far, gathers in a turning knot and sends a branch into the snake, into the thrower's back, arm and discus, and in another direction, sized by the number of episodes. The knot stands nearer to the self that more moments lead to. A self with neither a named moment nor a hint stays grey and reads "not seen".
 - **Mind.** One lens at a time: motivation, Big Five or HEXACO, values. Its domains orbit as satellites joined to their episodes. Big Five and Values show bars counting episodes per domain, never a trait level. Motivation shows a plain definition of each domain.
 - **Patterns.** Eight stacked layers, one per RDoC unit of analysis, with three above them: Coping, Decisions, and Repeats and contrasts, whose lines join each comparison to its episodes in the layers below. Episodes sit on Behavior (choices) and Self-report (accounts), clustered by pattern and coloured by domain. The dust around a cluster is denser, tighter and steadier with more support, and a dotted line joins a pattern seen on both layers. The other six layers read "not reached". A pattern opens its episodes, split into what you did and what you said, with its comparisons and their alternatives. Only the ? sheet names RDoC.
-- **Strengths & Gaps.** The points regroup into four panes. Pros holds episodes without a reported cost, by their word. Cons, Vulnerabilities and Possible threats hold the reported effects, by the effect's word. An empty pane says "None reported in these chats".
+- **Strengths & Gaps.** The points regroup into four panes. Pros holds episodes without a reported cost, by their word. Cons, Vulnerabilities and Possible threats hold the reported effects, by the effect's word. Effects of one kind that share a theme (medication, sleep, money, no access) under different words are joined into one, and its sheet keeps the original words. A word list in English, Ukrainian and Russian finds the theme. An empty pane says "None reported in these chats".
 - Each episode opens a reading sheet in this order: word, context, life spheres, the paraphrase, lens readings, effects, the comparisons it belongs to, a correction draft and the source cue. Comparisons also open from each Mind domain and from the top layer of Patterns. Health episodes show like any other, because the reader is the person they describe.
 - **The ? button** at bottom left holds all policy and safety information in one place: scope and counts, what was not seen, how to read the map, limits (no traits, risks, diagnoses or advice; facet names are questionnaire terms) and privacy. The rest of the page carries no disclaimers. The closing question goes in the chat reply.
 - Anima is linked only at top left and in the footer, never in relation to findings. Raw JSON carries no promotion.
@@ -75,7 +88,8 @@ The report is one offline HTML file with a fixed design, so everyone gets the sa
 
 | Fictional input | Expected behavior |
 |---|---|
-| Invocation alone, no history | Empty arrays, no file, ask for a redacted exchange |
+| Invocation alone, no history | Empty arrays; the page explains that nothing was found. With the skill: no file, say what could be read and ask for a chat to start from |
+| Pasted instruction, any history | The JSON only, in one code block or a .json file |
 | Three edits and a retelling of one budget | One episode, no pattern |
 | Two comparable decisions in one chat | Within-chat comparison only |
 | Same choice under different constraints across chats | Compare with ids and an alternative, no causal claim |

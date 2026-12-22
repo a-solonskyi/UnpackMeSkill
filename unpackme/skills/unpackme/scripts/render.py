@@ -71,7 +71,7 @@ def check(data):
         require(isinstance(key, str) and re.fullmatch(r"e[1-9][0-9]*", key) and key not in seen, f"Episode id {key!r} is invalid or repeated")
         chat = episode["chat"]
         require(isinstance(chat, str) and re.fullmatch(r"c[1-9][0-9]*", chat) and int(chat[1:]) <= chats, f"{key} chat must be c1 to c{chats}")
-        require(type(episode["turn"]) is int and episode["turn"] > 0, f"{key} turn must be a positive whole number")
+        require(type(episode["turn"]) is int and episode["turn"] >= 0, f"{key} turn must be a whole number, 0 when unknown")
         require(episode["kind"] in ("account", "choice"), f"{key} kind must be account or choice")
         spheres = episode["spheres"]
         require(isinstance(spheres, list) and spheres and all(isinstance(k, str) for k in spheres) and len(set(spheres)) == len(spheres) and set(spheres) <= SPHERES, f"{key} spheres must be distinct known sphere keys")
